@@ -333,7 +333,11 @@ export default async function Home() {
     <section className="premium-contact-cta future-cta" aria-labelledby="contact-cta-heading">
       <div>
         <p className="future-kicker">Start your solar project</p>
-        <h2 id="contact-cta-heading">Your Future Starts <em>With Solar.</em></h2>
+        <h2 id="contact-cta-heading">
+          <span>Your Future</span>{" "}
+          <span>Starts With</span>{" "}
+          <span><em>Solar.</em></span>
+        </h2>
         <p>Take the next step towards smarter energy. Connect with our team to discover the right solar solution for your needs.</p>
       </div>
       <div className="premium-cta-actions">
